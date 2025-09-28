@@ -1,0 +1,76 @@
+body {
+  margin: 0;
+  padding: 0;
+  background-color: #d2b48c;
+  font-family: Arial, sans-serif;
+}
+
+#game-container {
+  position: relative;
+  width: 400px;
+  height: 600px;
+  background-color: #f5f5dc; 
+  overflow: hidden;
+  margin: 30px auto;
+  border: 5px solid #8b4513; 
+  border-radius: 20px;
+  box-shadow: 0 8px 20px rgba(139, 69, 19, 0.4);
+}
+
+#bird {
+  position: absolute;
+  width: 40px;
+  height: 40px;
+  margin-left: 10px;
+  background: radial-gradient(circle, #654321, #3d1f0b); 
+  border-radius: 50%;
+  border: 2px solid #3d1f0b;
+  box-shadow: 0 3px 6px rgba(61, 31, 11, 0.5);
+}
+
+.pipe {
+  position: absolute;
+  width: 60px;
+  background: linear-gradient(to bottom, #1e90ff, #104e8b); 
+  border: 4px solid #add8e6; 
+  border-radius: 10px;
+  box-shadow: 0 5px 10px rgba(16, 78, 139, 0.4);
+}
+
+#instructions {
+  text-align: center;
+  margin-top: 20px;
+  font-size: 16px;
+  color: #8b4513; 
+  text-shadow: 1px 1px 2px #fff;
+}
+
+#scoreboard {
+  text-align: center;
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  color: #8b4513; 
+}
+
+#play-again {
+  display: none;
+  margin: 20px auto;
+  padding: 10px 20px;
+  font-size: 18px;
+  cursor: pointer;
+  background-color: #28a745; 
+  color: white; 
+  border: none;
+  border-radius: 10px;
+  transition: transform 0.2s, background-color 0.2s;
+}
+
+#play-again:hover {
+  background-color: #218838; 
+  transform: scale(1.1);
+}
+
+#textcol{
+  color: black;
+}
